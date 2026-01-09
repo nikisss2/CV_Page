@@ -1,0 +1,100 @@
+body {
+    height: 5000px;
+    background-color: #b3ccff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    text-align: center;
+}
+
+.avatar {
+    width: 300px;
+}
+
+.header_title {
+    font-size: 29px;
+}
+.header_subtitle {
+    color: #363b5c;
+}
+
+main {
+    border: 1px solid #32385c;
+    text-align: center;
+}
+
+.skills ol {
+    list-style: none;
+}
+
+.separator {
+    width: 50%;
+    height: 3px;
+    background: #8d81ff;
+}
+
+.video {
+    width: 800px;
+    height: 490px;
+}
+
+.ed_table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.ed_table th,
+.ed_table td {
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+.quote {
+    font-size: 32px;
+}
+
+form {
+    width: 600px;
+    margin: 0 auto;
+}
+
+.form__control {
+    width: 100%;
+}
+.control--text{
+    width: 60%;
+}
+
+.form__submit {
+    display: block;
+    margin: 0 auto;
+}
+
+footer {
+    height: 100px;
+    text-align: center;
+    background-color: #dde6ff;
+}
+
+.contacts__link {
+    text-decoration: none;
+    color: #32385c;
+}
+
+.video {
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

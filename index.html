@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>CV Page</title>
+
+</head>
+<body>
+    <a href=" "></a>
+    <header class="header">
+        <img src="avatar.png" alt="Аватар" class="avatar">
+        <h1 class="header_title">Nikita La</h1>
+        <h2 class="header_subtitle">Frontend DevOps</h2>
+    </header>
+    
+    <main>
+        <section class="skills">
+            <h3>Skills</h3>
+
+            <details>
+                <summary>Skills list</summary>
+                <ol>
+                    <li>1. HTML</li>
+                    <li>2. CSS</li>
+                    <li>3. JS</li>
+                    <li>4. REACT</li>
+                    <li>5. TypeScript</li>
+                </ol>
+            </details>
+        </section>
+
+        <article class="article">
+            <h4>Short art about me</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit veritatis iste dolorum accusantium dolore odit doloribus soluta quia autem, sunt facere voluptate, cum eius inventore nesciunt, iure maiores dignissimos tenetur.</p>
+        </article>
+
+        <section class="gallery">
+            <h3>gallery</h3>
+            <img src="https://placehold.co/250x250" alt="placehold image">
+            <img src="https://placehold.co/250x250" alt="placehold image">
+            <img src="https://placehold.co/250x250" alt="placehold image">
+        </section>
+        <hr class="separator">
+
+        <section >
+            <iframe class="video" src="https://www.youtube.com/embed/N-Fa1tm3oz0?list=PLV9lBwGQ2FU1VOctyWifetyMMC-OTJ51e" title="24. Frontender[1.0] CV Page. Вёрстка первой страницы HTML, CSS"  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+
+        <section class="hobby">
+            <h4>My hobbies</h4>
+
+            <details>
+                <summary>hobbies</summary>
+
+                <ol>
+                    <li>Painting</li>
+                    <li>design</li>
+                    <li>it</li>
+                </ol>
+            </details>
+        </section>
+        <hr class="separator">
+
+        <section class="ed">
+            <table class="ed_table">
+                <thead>
+                    <tr>
+                        <th>College</th>
+                        <th>Proffesion</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>IT school</td>
+                        <td>Angular Dev</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>IT School</td>
+                        <td>React Dev</td>
+                        <td>2024</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="quote">
+            <blockquote>
+                Действие - единственный путь к успеху
+            </blockquote>
+        </section>
+
+        <section class="interaction">
+            <form action="https://ya.ru" class="form" method="get" target="_blank">
+                <fieldset>
+                    <legend>Required fields: </legend>
+
+                    <label for="firstName-id">First Name: </label>
+                    <input type="text" name="firstName" id="firstName-id" class="form__control" placeholder="First NAME" required>
+    
+                    <label for="lastName-id">Last Name: </label>
+                    <input type="text" name="lastName" id="lastName-id" class="form__control" placeholder="Last NAME" required>
+    
+                    <label for="email-id">Email: </label>
+                    <input type="email" id="email-id" class="form__control" placeholder="Email" required>
+                </fieldset><br>
+                <textarea name="Question" cols="30" rows="7" class="form__control control--text" placeholder="Question"></textarea>
+                <br>
+                <button class="form__submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    <hr class="separator">
+    <footer>
+        <address>
+            <a href="mailto:it@mail.ru" class="contacts__link">it@mail.ru</a><br><br>
+            <a href="tel:+99894122131" class="contacts__link">+99894122131</a>
+        </address>
+    </footer>
+</body>
+</html>
